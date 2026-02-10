@@ -22,7 +22,7 @@ os.environ["GOOGLE_API_KEY"] = "AIzaSyDrwhss_ONkk-lX9PEDntT-DmZWSx7-Nj8"
 embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
 
 # Calling the
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash")
+llm = ChatGoogleGenerativeAI(model="gemini-exp-1206")
 
 
 def ask(query):
